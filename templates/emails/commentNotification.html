@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>New Comment on Your Post</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; }
+    .header { background: #9b59b6; color: white; padding: 20px; text-align: center; border-radius: 8px 8px 0 0; }
+    .content { background: #f9f9f9; padding: 20px; border: 1px solid #ddd; border-top: none; }
+    .button { display: inline-block; background: #9b59b6; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; margin-top: 15px; }
+    .comment-box { background: white; padding: 15px; border-left: 4px solid #9b59b6; margin: 15px 0; }
+    .footer { text-align: center; margin-top: 20px; font-size: 12px; color: #666; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>New Comment on Your Post</h1>
+  </div>
+  <div class="content">
+    <p>Hi {{postAuthorName}},</p>
+    <p><strong>{{commenterName}}</strong> has commented on your post "<strong>{{postTitle}}</strong>".</p>
+    <div class="comment-box">
+      <p>"{{commentContent}}..."</p>
+    </div>
+    <a href="{{postUrl}}" class="button">View Comment</a>
+  </div>
+  <div class="footer">
+    <p>This is an automated message. Please do not reply.</p>
+  </div>
+</body>
+</html>
